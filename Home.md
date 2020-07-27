@@ -1,5 +1,5 @@
-Welcome to the ArkManager wiki!
+欢迎来到 ArkManager wiki!
 
-欢迎来到ArkManager wiki!
-
-感谢您的使用，我们正在逐渐完善中。
+若要部署 ArkManager，需要完成如下操作：
+1. 部署服务端
+2. 部署网页端
